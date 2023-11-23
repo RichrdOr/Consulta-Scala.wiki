@@ -5,6 +5,7 @@
 1. Crear una función con nombre (integracion) que use el método de Simpson para
 calcular el valor aproximado de cualquier función .
 
+```scala
 def integracion(f:Double => Double,a:Double,b:Double): Double = {
 
   val x:Double = (a + b) / 2
@@ -60,3 +61,4 @@ error(valorEsperado = 1.71828,res4)
 error(valorEsperado = 0.828427,res5)
 
 error(valorEsperado = 0.785398,res6)
+```
