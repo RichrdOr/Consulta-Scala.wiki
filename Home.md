@@ -6,6 +6,8 @@
 calcular el valor aproximado de cualquier función .
 
 ```scala
+
+//Primero se crea una funcion llamada integracion que recibe 3 parametros
 def integracion(f:Double => Double,a:Double,b:Double): Double = {
 
   val x:Double = (a + b) / 2
@@ -13,6 +15,8 @@ def integracion(f:Double => Double,a:Double,b:Double): Double = {
   (b - a) * (f(a) + 4 * f(x) + f(b) ) / 6
 
 }
+
+//Ejercicios
 
 val f1 =(x:Double) => -Math.pow(x,2) + (8 * x) - 12
 
@@ -42,11 +46,15 @@ val f7 = (x:Double) => 1 / (1 + math.pow(x,2))
 
 integracion(f7,0,1)
 
+//funcion error que recibe 2 parametros y usa una funcion abs para calcular el valor absoluto
+
 def error( valorEsperado:Double,valorObtenido:Double): Double ={
 
   math.abs(valorEsperado - valorObtenido)
 
 }
+
+//calculo de valor absoluto
 
 error(valorEsperado = 7.33,res0)
 
